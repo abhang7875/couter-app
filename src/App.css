@@ -36,3 +36,9 @@
     transform: rotate(360deg);
   }
 }
+
+/* New styles can be added below */
+.counter {
+  margin: 20px;
+  font-size: 24px;
+}
