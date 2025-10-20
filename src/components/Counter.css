@@ -1,0 +1,25 @@
+    button {
+        font-size: 16px;
+        width: 100px;
+        margin: 10px;
+        cursor: pointer;
+        color: white;
+        padding: 15px;
+        border-radius: 30px;
+        border-color: black;
+        border-width: 5px
+    }
+    
+    .increment-btn {
+        background-color: #00a5ab;
+    }
+
+    .counter-value {
+        font-size: 50px;
+        padding: 20px;
+    }
+
+    .reset-btn {
+        width: 200px;
+        background-color: #824f8c;
+    }
